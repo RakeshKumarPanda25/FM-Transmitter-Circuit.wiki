@@ -2,7 +2,7 @@ Welcome to the FM-Transmitter-Circuit!
 
 A radio transmitter or just transmitter is an electronic device which produces radio waves with an antenna. The transmitter itself generates a radio frequency alternating current, which is applied to the antenna. When excited by this alternating current, the antenna radiates radio waves. These are necessary component parts of all electronic devices that communicate by radio, such as radio and television broadcasting stations etc. A personal FM transmitter is a low-power FM radio transmitter that broadcasts a signal from a portable audio device (such as an MP3 player) to a standard FM radio. Most of these transmitters plug into the device's headphone jack and then broadcast the signal over an FM broadcast band frequency, so that it can be picked up by any nearby radio. This allows portable audio devices to make use of the louder or better sound quality of a home audio system or car stereo without requiring a wired connection.
 
-**1. Introduction **
+**1. Introduction**
 
 The FM transmitter is a single transistor circuit. In the telecommunication, the frequency modulation (FM) transfers the information by varying the frequency of the carrier wave according to the message signal. Generally, the FM transmitter uses VHF radio frequencies of 87.5 to 108.0 MHz to transmit & receive the FM signal. This transmitter accomplishes the most excellent range with less power. The performance and working of the wireless audio transmitter circuit depend on the induction coil & variable capacitor. Application of Fm Transmitter  The FM transmitters are used in the homes like sound systems in halls to fill the sound with the audio source.  These are also used in cars and fitness centers.  The correctional facilities have used in the FM transmitters to reduce the prison noise in common areas.
 
@@ -49,7 +49,7 @@ For improved circuit analysis we placed all the component in PCB board and solde
 
 
 
-**6. Analysis **
+**6. Analysis**
 
 As FM transmitter wireless device, it requires precision attached to every component so that the audio signal at the output must be clear and loud without any distortion. Soldering of the components must be in proper manner. If any component is not properly joined to the PCB the output of the circuit leads to transmit of audio signal to other frequency. The stability of the above circuit could be improved by increasing the number of turns in the antenna. This enhances the response of the circuits due to a couple of reasons. The antenna gets aloof from the collector of the transistor allowing it to function freely without unnecessary loading, and the slipping of the antenna to the top further allows the relevant side of the coil to get a higher stepped-up voltage induced across itself and the coil generating a higher concentration of transmission power on the antenna. The inductor must be done properly using the copper wire.
 The sent signals can be received over any standard FM radio, tuned accurately to the respective frequency. We started at 80MHz then we tuned FM radio by 0.1 MHz calibrated after that we got to catch the signal at 94.3 MHZ.
@@ -151,6 +151,7 @@ The objective of the experiment is fulfilled we designed the circuit the accordi
 
 
 **9. References**
+
 https://www.elprocus.com/making-of-fm-transmitter-circuit-working-application/
 
 https://circuitdigest.com/electronic-circuits/how-to-build-fm-transmitter-circuit
